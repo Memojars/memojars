@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEMOJA — Ожившие воспоминания в стекле</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        .hero-section {
+            background: linear-gradient(rgba(10, 10, 20, 0.7), rgba(10, 10, 20, 0.7)), url('hero.png');
+            background-size: cover; background-position: center;
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #818cf8, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-[#0f1115] text-white">
+
+    <header class="hero-section h-screen flex items-center justify-center text-center px-4">
+        <div class="max-w-5xl">
+            <div class="mb-6 inline-block py-1 px-4 rounded-full border border-indigo-500/50 bg-indigo-500/10 text-indigo-300 text-sm tracking-widest uppercase">
+                10 000+ счастливых историй в 30 странах
+            </div>
+            <h1 class="text-5xl md:text-8xl font-extrabold mb-8 tracking-tighter leading-tight">
+                Ваши воспоминания <br>теперь можно <span class="text-gradient">потрогать</span>
+            </h1>
+            <p class="text-xl md:text-2xl font-light mb-10 max-w-3xl mx-auto text-gray-300 leading-relaxed">
+                Мы превращаем ваши истории любви, безумных путешествий и важных «да» в уникальные физические миры внутри стеклянной сферы.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#order" class="bg-indigo-600 hover:bg-indigo-500 text-white px-12 py-5 rounded-full text-xl font-bold transition-all shadow-2xl shadow-indigo-500/20">
+                    Начать путешествие
+                </a>
+                <a href="#works" class="border border-white/20 hover:bg-white/10 text-white px-12 py-5 rounded-full text-xl font-bold transition-all">
+                    Смотреть примеры
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-32 bg-white text-gray-900">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-6xl font-black mb-6 tracking-tight">Подарок, который <span class="text-indigo-600">выбросят</span>?</h2>
+                <p class="text-xl text-gray-500">Давайте будем честными: большинство подарков — это мусор в красивой обертке.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-10 rounded-3xl bg-gray-50 border border-gray-100">
+                    <div class="text-5xl font-black text-indigo-600 mb-4">78%</div>
+                    <h4 class="font-bold text-xl mb-3">Выгорание от выбора</h4>
+                    <p class="text-gray-600 leading-relaxed">Люди впадают в ступор, не зная, чем удивить. В итоге покупают то, что уже есть.</p>
+                </div>
+                <div class="p-10 rounded-3xl bg-gray-50 border border-gray-100">
+                    <div class="text-5xl font-black text-rose-500 mb-4">64%</div>
+                    <h4 class="font-bold text-xl mb-3">Эффект 90 дней</h4>
+                    <p class="text-gray-600 leading-relaxed">Почти все подарки становятся хламом и забываются уже через три месяца. Деньги на ветер.</p>
+                </div>
+                <div class="p-10 rounded-3xl bg-gray-50 border border-gray-100">
+                    <div class="text-5xl font-black text-amber-500 mb-4">∞</div>
+                    <h4 class="font-bold text-xl mb-3">Цифровая амнезия</h4>
+                    <p class="text-gray-600 leading-relaxed">Ваши лучшие моменты заперты в гигабайтах облака. Вы их никогда не пересматриваете.</p>
+                </div>
+            </div>
+            <div class="mt-20 text-center">
+                <p class="text-2xl font-bold italic text-indigo-900">
+                    "Подарите то, что нельзя купить в обычном магазине — эмоцию, застывшую во времени."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="works" class="py-32 bg-[#0f1115]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-black text-center mb-16 uppercase italic tracking-tighter">MEMOJA — Капсула ваших смыслов</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="group relative">
+                    <img src="karaoke.png" alt="Караоке" class="rounded-3xl w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent flex items-end p-8">
+                        <div>
+                            <h4 class="text-2xl font-bold uppercase">Вечер караоке</h4>
+                            <p class="text-gray-400">Тот самый момент, когда сорвали голоса от счастья.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative">
+                    <img src="boats.png" alt="Кораблики" class="rounded-3xl w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent flex items-end p-8">
+                        <div>
+                            <h4 class="text-2xl font-bold uppercase">Сцена у воды</h4>
+                            <p class="text-gray-400">Тишина, кораблики и обещание быть рядом.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative">
+                    <img src="wedding.png" alt="Свадьба" class="rounded-3xl w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent flex items-end p-8">
+                        <div>
+                            <h4 class="text-2xl font-bold uppercase">Магия момента</h4>
+                            <p class="text-gray-400">История одной клятвы, воссозданная до мелочей.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-24 grid md:grid-cols-3 gap-12 text-center border-t border-white/10 pt-24">
+                <div>
+                    <div class="text-3xl mb-4 font-black text-indigo-500">Personalized</div>
+                    <p class="text-gray-400">Никаких шаблонов. Только ваш сюжет и ваши герои.</p>
+                </div>
+                <div>
+                    <div class="text-3xl mb-4 font-black text-pink-500">AI + Handmade</div>
+                    <p class="text-gray-400">Нейросети рисуют эскиз, живые мастера собирают мир руками.</p>
+                </div>
+                <div>
+                    <div class="text-3xl mb-4 font-black text-indigo-500">Priceless</div>
+                    <p class="text-gray-400">Стоимость банки — вложение в отношения, которое окупается слезами счастья.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 bg-indigo-600 text-white overflow-hidden relative">
+        <div class="container mx-auto px-6 max-w-6xl relative z-10">
+            <div class="flex flex-col md:flex-row items-center gap-20">
+                <div class="md:w-1/2">
+                    <img src="founders.jpg" alt="Аркадий и Ира" class="rounded-3xl shadow-2xl rotate-3 hover:rotate-0 transition duration-500">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl md:text-5xl font-black mb-8 leading-tight italic">Стартап, рожденный из любви, а не из PowerPoint</h2>
+                    <p class="text-xl mb-6 leading-relaxed opacity-90">
+                        «Всё началось с большой ссоры. Ира уехала, а я остался в пустой квартире. Я понял, что у меня нет ничего осязаемого, что вернуло бы тепло наших дней. Тогда я сделал первую банку — наш вечер на крыше. <span class="font-bold underline decoration-pink-400">Это спасло нас».</span>
+                    </p>
+                    <p class="text-lg italic font-light">
+                        — Аркадий Панин, основатель
+                    </p>
+                    <div class="mt-10 p-6 glass-card rounded-2xl">
+                        <p class="text-lg">«Это настоящая терапия отношений. Один такой подарок говорит громче тысячи пустых слов» — Ира.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute top-0 right-0 text-[200px] font-black opacity-5 select-none translate-x-1/2 -translate-y-1/2">LOVE</div>
+    </section>
+
+    <section class="py-32 bg-white text-gray-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-black mb-16 uppercase italic">Что хранят в наших банках?</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-8 rounded-2xl bg-gray-50 hover:bg-indigo-50 transition border border-gray-100">
+                    <h5 class="font-black mb-2 uppercase italic text-indigo-600">Романтика</h5>
+                    <p class="text-sm">Первое свидание, ужин под дождем или то самое предложение.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-gray-50 hover:bg-rose-50 transition border border-gray-100">
+                    <h5 class="font-black mb-2 uppercase italic text-rose-600">Примирение</h5>
+                    <p class="text-sm">Лучший способ сказать «прости», когда слова закончились.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-gray-50 hover:bg-indigo-50 transition border border-gray-100">
+                    <h5 class="font-black mb-2 uppercase italic text-indigo-600">Семья</h5>
+                    <p class="text-sm">Новогодние традиции и уют бабушкиного дома.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-gray-50 hover:bg-rose-50 transition border border-gray-100">
+                    <h5 class="font-black mb-2 uppercase italic text-rose-600">Digital Love</h5>
+                    <p class="text-sm">Ваша история знакомства в Tinder или по переписке.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="order" class="py-32 bg-black text-white text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-7xl font-black mb-8 italic tracking-tighter uppercase">Инвестируйте в <span class="text-indigo-500">эмоции</span></h2>
+            <p class="text-2xl text-gray-500 mb-12">Не дайте вашим воспоминаниям раствориться. Сохраните их навсегда.</p>
+            <button class="bg-indigo-600 hover:bg-indigo-500 text-white px-16 py-8 rounded-full text-3xl font-black transition-all shadow-2xl shadow-indigo-500/40 transform hover:-translate-y-2 uppercase">
+                Заказать MEMOJA
+            </button>
+            <div class="mt-32 pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="text-3xl font-black tracking-widest italic">MEMOJA</div>
+                <div class="flex gap-10 opacity-50 font-bold uppercase text-xs tracking-widest">
+                    <a href="#" class="hover:text-white transition">Instagram</a>
+                    <a href="#" class="hover:text-white transition">FAQ</a>
+                    <a href="#" class="hover:text-white transition">Privacy</a>
+                </div>
+                <p class="text-gray-600">© 2026 LAB OF LOVE INC.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
